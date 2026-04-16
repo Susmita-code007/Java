@@ -1,0 +1,6 @@
+Divide by special characters.
+
+// remove leading spaces
+        s = s.trim();
+        // split by multiple spaces
+        List<String> wordList = Arrays.asList(s.split("\\s+"));
