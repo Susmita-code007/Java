@@ -4,3 +4,28 @@ Divide by special characters.
         s = s.trim();
         // split by multiple spaces
         List<String> wordList = Arrays.asList(s.split("\\s+"));
+
+
+
+*********************************
+
+What is record?
+It's just a compact Java class that holds data. These two are identical:
+java// Old way
+class Item {
+    int value, left, right;
+    Item(int value, int left, int right) {
+        this.value = value;
+        this.left = left;
+        this.right = right;
+    }
+    int value() { return value; }
+    int left()  { return left; }
+    int right() { return right; }
+}
+
+// New way (Java 16+) - same thing, one line
+record Item(int value, int left, int right) {}
+
+
+*****************************
